@@ -9,7 +9,7 @@ Winning strategy ของชุดข้อมูลนี้ตามโคร
 | Parent product | CityMETER (City Intelligence Base Layer ของ Landometer) · แกน Land |
 | Dataset | Shophouse for Rent — ค่าเช่าที่ขอต่อคูหา จากทะเบียนวิจัยของประกาศอาคารพาณิชย์ให้เช่าในประเทศไทย รายจังหวัดและเขต/อำเภอ |
 | ทะเบียน | ทะเบียนชุดข้อมูล CityMETER `research.TH.shophouse_for_rent` กลุ่ม **Land** |
-| รุ่นเอกสาร | 0.2.6 · 25 ธ.ค. 2569 |
+| รุ่นเอกสาร | 0.2.7 · 26 ธ.ค. 2569 |
 | สถานะ | เดโมจากข้อมูลวิจัยรอบแรก ยังไม่ใช่ production และยังไม่มี dataset id ใน production (`shophouseRent` เป็นข้อเสนอของ repo นี้) |
 | ผู้รับผิดชอบ | Landometer · CityMETER |
 
