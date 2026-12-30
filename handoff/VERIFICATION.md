@@ -1,4 +1,6 @@
-# CityMETER Shophouse for Rent 0.2.7 — verification
+# CityMETER Shophouse for Rent 0.3.0 — verification
+
+**Release 0.3.0 (2026-12-30, cache tag `20261230-r1`):** the research sheet of 30 December: 1,272 listings in 63 provinces, 1,087 of them checked, 568 with a price per unit. 437 rows from 22 sites that ask for permission first, or whose terms could not be read, are not in the file. Every listing seen on a site carries the site's name and a link to its own page (1,259 of 1,280 rows; the rest are signs seen in street imagery). This demo's own tests pass (303 / 303), and the demo hub's check of a new demo passes.
 
 **Release 0.2.7 (2026-12-26, cache tag `20261226-r1`):** citymeter-shell 0.10.1: the dataset picker lists Non-bank, in Location. No data file changes. This demo's own tests pass.
 
