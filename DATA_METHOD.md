@@ -1,6 +1,6 @@
 # CityMETER · Shophouse for Rent — data and method
 
-CityMETER · Shophouse for Rent รุ่น 0.3.2 · ชุดข้อมูล CityMETER Shophouse for Rent · แหล่ง ชีตวิจัย CityMETER (`research.TH.shophouse_for_rent` แท็บ `01_LISTINGS` `02_SOURCES` และจุดกล้องกับทิศของแท็บ `17_SV_VIEW`) · อ่านชีต 30 ธ.ค. 2569 · ทีมวิจัยตรวจรายการ 18–30 ธ.ค. 2569 · ขอบเขต ประเทศไทย รายจังหวัด และรายเขต/อำเภอตามรหัสพื้นที่ของ CityMETER production
+CityMETER · Shophouse for Rent รุ่น 0.3.3 · ชุดข้อมูล CityMETER Shophouse for Rent · แหล่ง ชีตวิจัย CityMETER (`research.TH.shophouse_for_rent` แท็บ `01_LISTINGS` `02_SOURCES` และจุดกล้องกับทิศของแท็บ `17_SV_VIEW`) · อ่านชีต 30 ธ.ค. 2569 · ทีมวิจัยตรวจรายการ 18–30 ธ.ค. 2569 · ขอบเขต ประเทศไทย รายจังหวัด และรายเขต/อำเภอตามรหัสพื้นที่ของ CityMETER production
 
 ไฟล์ส่งออกของชีตวิจัยอยู่นอก repo (SHA-256 `1e7023953ea7f807bdb7fdac4f26380889b69f54eca26a5b15d648314772f208` · 2,746,134 ไบต์ · แท็บ `01_LISTINGS` 1717 แถว) หน้าเว็บอ่านเฉพาะช่องที่ `scripts/dataset.json` ประกาศ
 
