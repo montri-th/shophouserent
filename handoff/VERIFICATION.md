@@ -1,5 +1,7 @@
 # CityMETER Shophouse for Rent 0.3.0 — verification
 
+**Release 0.3.2 (2026-12-31, cache tag `20261231-r5`):** citymeter-shell 0.12.0: how much the page is used is counted in totals, without knowing who; a line under the answer says what is counted and turns it off. No data file changes. This demo's own tests pass.
+
 **Release 0.3.1 (2026-12-31, cache tag `20261231-r1`):** citymeter-shell 0.11.0: a name typed opens what it means, every view has a short link to send, a place can be kept and set beside another, and the market section says its findings as cards with the people who live round a point. No data file changes. This demo's own tests pass.
 
 **Release 0.3.0 (2026-12-30, cache tag `20261230-r1`):** the research sheet of 30 December: 1,272 listings in 63 provinces, 1,087 of them checked, 568 with a price per unit. 437 rows from 22 sites that ask for permission first, or whose terms could not be read, are not in the file. Every listing seen on a site carries the site's name and a link to its own page (1,259 of 1,280 rows; the rest are signs seen in street imagery). This demo's own tests pass (303 / 303), and the demo hub's check of a new demo passes.
